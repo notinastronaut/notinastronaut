@@ -1,7 +1,7 @@
 ㅤ<img src="https://github.com/user-attachments/assets/87f230bd-70d1-4590-b2e0-ed2d7ea55b3a" align="left" width="300" alt="Logo"> ㅤ
 
 
-ㅤㅤㅤㅤㅤㅤㅤ[𝚙𝚛𝚗𝚜](https://pronouns.cc/@drfreakshow/%E2%9C%A9%20%20%20%F0%9D%98%8E%F0%9D%98%B3%F0%9D%98%A2%F0%9D%98%A4%F0%9D%98%A6) ㅤㅤ[𝚜𝚝𝚛𝚊𝚠](https://doctorrygrace.straw.page/)
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[𝚙𝚛𝚗𝚜](https://pronouns.cc/@drfreakshow/%E2%9C%A9%20%20%20%F0%9D%98%8E%F0%9D%98%B3%F0%9D%98%A2%F0%9D%98%A4%F0%9D%98%A6) ㅤㅤ[𝚜𝚝𝚛𝚊𝚠](https://doctorrygrace.straw.page/)
 ㅤㅤ  [𝚊𝚝𝚊](https://notinastronaut.atabook.org/?page=1)
 ㅤㅤㅤㅤ
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://github.com/user-attachments/assets/3a0c92d7-cfb5-42b0-ac9f-b967ee000278" width="400" alt="Logo"> 
