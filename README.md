@@ -3,8 +3,7 @@
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[𝚙𝚛𝚗𝚜](https://pronouns.cc/@drfreakshow)ㅤㅤ[𝚜𝚝𝚛𝚊𝚠](https://doctorrygrace.straw.page/)
 ㅤㅤ  [𝚊𝚝𝚊](https://notinastronaut.atabook.org/?page=1)
-ㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src="https://github.com/user-attachments/assets/3a0c92d7-cfb5-42b0-ac9f-b967ee000278" width="400" alt="Logo"> 
+ㅤㅤㅤㅤ<img src="https://github.com/user-attachments/assets/3a0c92d7-cfb5-42b0-ac9f-b967ee000278" width="400" alt="Logo"> 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝘳𝘺𝘭𝘢𝘯𝘥 𝘨𝘳𝘢𝘤𝘦 𝘧𝘪𝘤𝘵𝘪𝘰𝘯𝘬𝘪𝘯 ㅤ꒰ঌ ໒꒱ㅤ 𝙣𝙤 𝙨𝙝𝙞𝙥𝙨 , 𝙥𝙡𝙚𝙖𝙨𝙚
 
 
