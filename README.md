@@ -1,7 +1,7 @@
 ㅤ<img src="https://github.com/user-attachments/assets/87f230bd-70d1-4590-b2e0-ed2d7ea55b3a" align="left" width="300" alt="Logo"> ㅤ
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ[𝚙𝚛𝚗𝚜](https://pronouns.cc/@drfreakshow)⠀ ⠀ ⠀ ⠀ ⠀  [𝚜𝚝𝚛𝚊𝚠](https://doctorrygrace.straw.page/)
+⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀[𝚙𝚛𝚗𝚜](https://pronouns.cc/@drfreakshow)⠀ ⠀ ⠀ ⠀ ⠀  [𝚜𝚝𝚛𝚊𝚠](https://doctorrygrace.straw.page/)
 ⠀ ⠀ ⠀ ⠀ ⠀  [𝚊𝚝𝚊](https://notinastronaut.atabook.org/?page=1)
 ㅤㅤㅤㅤ<img src="https://github.com/user-attachments/assets/3a0c92d7-cfb5-42b0-ac9f-b967ee000278" width="400" alt="Logo"> 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ𝘳𝘺𝘭𝘢𝘯𝘥 𝘨𝘳𝘢𝘤𝘦 𝘧𝘪𝘤𝘵𝘪𝘰𝘯𝘬𝘪𝘯 ㅤ꒰ঌ ໒꒱ㅤ 𝙣𝙤 𝙨𝙝𝙞𝙥𝙨 , 𝙥𝙡𝙚𝙖𝙨𝙚
