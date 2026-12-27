@@ -4,7 +4,7 @@
 ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀[𝚙𝚛𝚗𝚜](https://pronouns.cc/@drfreakshow)⠀ ⠀ ⠀ ⠀ ⠀  [𝚜𝚝𝚛𝚊𝚠](https://doctorrygrace.straw.page/)
 ⠀ ⠀ ⠀ ⠀ ⠀  [𝚊𝚝𝚊](https://notinastronaut.atabook.org/?page=1)
 ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀<img src="https://github.com/user-attachments/assets/3a0c92d7-cfb5-42b0-ac9f-b967ee000278" width="400" alt="Logo"> 
-ㅤㅤㅤㅤㅤㅤ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ㅤ⠀ ⠀ ⠀ ⠀ ⠀ㅤㅤㅤ𝘳𝘺𝘭𝘢𝘯𝘥 𝘨𝘳𝘢𝘤𝘦 𝘧𝘪𝘤𝘵𝘪𝘰𝘯𝘬𝘪𝘯 ㅤ꒰ঌ ໒꒱ㅤ 𝙣𝙤 𝙨𝙝𝙞𝙥𝙨 , 𝙥𝙡𝙚𝙖𝙨𝙚
+ㅤㅤㅤㅤㅤㅤ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ㅤ⠀ ⠀ ㅤㅤ𝘳𝘺𝘭𝘢𝘯𝘥 𝘨𝘳𝘢𝘤𝘦 𝘧𝘪𝘤𝘵𝘪𝘰𝘯𝘬𝘪𝘯 ㅤ꒰ঌ ໒꒱ㅤ 𝙣𝙤 𝙨𝙝𝙞𝙥𝙨 , 𝙥𝙡𝙚𝙖𝙨𝙚
 
 
 
@@ -13,6 +13,6 @@
 ㅤ
 
 
-⠀ ⠀ ⠀<img src="https://github.com/user-attachments/assets/d7f8e56b-cf8a-41c1-8708-eb717f88b81b" width="460" alt="Logo">
+⠀ ⠀<img src="https://github.com/user-attachments/assets/d7f8e56b-cf8a-41c1-8708-eb717f88b81b" width="460" alt="Logo">
 
-⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀   <img src="https://github.com/user-attachments/assets/62f80377-4b28-436e-ad4b-207368317e44" width="200" alt="Logo"> ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀ [pony towns ry grace !!!](https://github.com/pt-everypony)
+⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀   <img src="https://github.com/user-attachments/assets/62f80377-4b28-436e-ad4b-207368317e44" width="200" alt="Logo"> ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀⠀ ⠀⠀ [pony towns ry grace !!!](https://github.com/pt-everypony)
